@@ -6,9 +6,10 @@
 
 | Система | Версия | Файл |
 | --- | --- | --- |
+| Windows 10 и 11 | 0.4.3 | [Скачать установщик](https://github.com/SuR1k-dev/RubezhVPN/releases/download/windows-0.4.3/RubezhVPN-0.4.3-setup.exe) |
+| Ubuntu, Debian, Mint | 0.4.3 | [Скачать .deb](https://github.com/SuR1k-dev/RubezhVPN/releases/download/linux-0.4.3/rubezhvpn-0.4.3.deb) |
+| Fedora, openSUSE | 0.4.3 | [Скачать .rpm](https://github.com/SuR1k-dev/RubezhVPN/releases/download/linux-0.4.3/rubezhvpn-0.4.3.rpm) |
 | Android 8 и новее | 0.3.2 | [Скачать APK](https://github.com/SuR1k-dev/RubezhVPN/releases/download/android-0.3.2/RubezhVPN-0.3.2-universal.apk) |
-| Windows 10 и 11 | готовится | |
-| Linux | готовится | |
 
 Все версии — в разделе [Releases](https://github.com/SuR1k-dev/RubezhVPN/releases).
 
@@ -21,6 +22,17 @@
 - Проверка адреса и скорости прямо в приложении.
 
 Приложению нужна действующая подписка RubezhVPN: без неё подключиться не получится.
+
+## Установка
+
+**Windows.** Запустите установщик. Windows может предупредить, что издатель неизвестен: у программы пока нет сертификата подписи. Нажмите «Подробнее» → «Выполнить в любом случае».
+
+**Linux.** Нужен systemd. В папке со скачанным файлом:
+
+```
+sudo apt install ./rubezhvpn-0.4.3.deb
+sudo dnf install ./rubezhvpn-0.4.3.rpm
+```
 
 ## Как проверить файл
 
