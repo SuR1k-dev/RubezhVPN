@@ -6,10 +6,10 @@
 
 | Система | Версия | Файл |
 | --- | --- | --- |
-| Windows 10 и 11 | 0.4.8 | [Скачать установщик](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.8/RubezhVPN-0.4.8-setup.exe) |
-| Ubuntu, Debian, Mint | 0.4.8 | [Скачать .deb](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.8/rubezhvpn-0.4.8.deb) |
-| Fedora, openSUSE | 0.4.8 | [Скачать .rpm](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.8/rubezhvpn-0.4.8.rpm) |
-| Android 8 и новее | 0.4.8 | [Скачать APK](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.8/RubezhVPN-0.4.8-universal.apk) |
+| Windows 10 и 11 | 0.4.9 | [Скачать установщик](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.9/RubezhVPN-0.4.9-setup.exe) |
+| Ubuntu, Debian, Mint | 0.4.9 | [Скачать .deb](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.9/rubezhvpn-0.4.9.deb) |
+| Fedora, openSUSE | 0.4.9 | [Скачать .rpm](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.9/rubezhvpn-0.4.9.rpm) |
+| Android 8 и новее | 0.4.9 | [Скачать APK](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.9/RubezhVPN-0.4.9-universal.apk) |
 
 Все версии — в разделе [Releases](https://github.com/SuR1k-dev/RubezhVPN/releases).
 
@@ -31,8 +31,8 @@
 **Linux.** Нужен systemd. В папке со скачанным файлом:
 
 ```
-sudo apt install ./rubezhvpn-0.4.8.deb
-sudo dnf install ./rubezhvpn-0.4.8.rpm
+sudo apt install ./rubezhvpn-0.4.9.deb
+sudo dnf install ./rubezhvpn-0.4.9.rpm
 ```
 
 ## Как проверить файл
