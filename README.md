@@ -6,17 +6,17 @@
 
 | Система | Версия | Файл |
 | --- | --- | --- |
-| Windows 10 и 11 | 0.4.5 | [Скачать установщик](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.5/RubezhVPN-0.4.5-setup.exe) |
-| Ubuntu, Debian, Mint | 0.4.5 | [Скачать .deb](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.5/rubezhvpn-0.4.5.deb) |
-| Fedora, openSUSE | 0.4.5 | [Скачать .rpm](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.5/rubezhvpn-0.4.5.rpm) |
-| Android 8 и новее | 0.4.5 | [Скачать APK](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.5/RubezhVPN-0.4.5-universal.apk) |
+| Windows 10 и 11 | 0.4.6 | [Скачать установщик](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.6/RubezhVPN-0.4.6-setup.exe) |
+| Ubuntu, Debian, Mint | 0.4.6 | [Скачать .deb](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.6/rubezhvpn-0.4.6.deb) |
+| Fedora, openSUSE | 0.4.6 | [Скачать .rpm](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.6/rubezhvpn-0.4.6.rpm) |
+| Android 8 и новее | 0.4.6 | [Скачать APK](https://github.com/SuR1k-dev/RubezhVPN/releases/download/v0.4.6/RubezhVPN-0.4.6-universal.apk) |
 
 Все версии — в разделе [Releases](https://github.com/SuR1k-dev/RubezhVPN/releases).
 
 ## Что умеет
 
 - Вход в подписку через Telegram, по почте или по ключу.
-- Серверы списком и проверка, какой из них быстрее.
+- Карта, серверы списком и проверка, какой из них быстрее.
 - Kill Switch: если VPN оборвётся, интернет закроется, пока подключение не вернётся.
 - Сам переключается на другой сервер, если выбранный не отвечает.
 - Проверка адреса и скорости прямо в приложении.
@@ -31,8 +31,8 @@
 **Linux.** Нужен systemd. В папке со скачанным файлом:
 
 ```
-sudo apt install ./rubezhvpn-0.4.5.deb
-sudo dnf install ./rubezhvpn-0.4.5.rpm
+sudo apt install ./rubezhvpn-0.4.6.deb
+sudo dnf install ./rubezhvpn-0.4.6.rpm
 ```
 
 ## Как проверить файл
